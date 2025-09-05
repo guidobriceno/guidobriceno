@@ -1,4 +1,11 @@
-## Hi there 👋
+# Olá 👋 - Yo soy Guido!
+Sou o Guido Briceño, Engenheiro Florestal, mestre em Ciências Florestais e
+doutorando em Geografia (AgroParisTech). 
+
+### Conecte-se comigo
+[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guidobricas@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC)](https://www.linkedin.com/in/guido-brice%C3%B1o-3b3278264/)
+
 
 <!--
 **guidobriceno/guidobriceno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
